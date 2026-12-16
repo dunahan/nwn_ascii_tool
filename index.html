@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Convert binary Neverwinter Nights 1 models to ASCII MDL in your browser.">
+  <title>NWN · MDL to ASCII</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="top"><a class="brand" href="./" aria-label="Home">N<span>✦</span>W</a><div class="topmeta">A SMALL TOOL FOR <strong>NEVERWINTER NIGHTS 1</strong></div><span class="badge"><i></i> RUNS LOCALLY</span></header>
+  <section class="intro"><div class="eyebrow"><span></span> MODEL TOOL / 01</div><h1>From binary<br><em>to ASCII.</em></h1><p>Decompile NWN models right in your browser. No account, no uploads, and no installation required.</p></section>
+  <section class="panel" aria-labelledby="upload-title">
+    <div class="panelhead"><div><div class="section-label">01 / SELECT FILES</div><h2 id="upload-title">Add models</h2></div><div class="tag">.MDL → ASCII .MDL</div></div>
+    <div class="drop" id="drop"><div class="dropicon" aria-hidden="true">↥</div><div><strong>Drop binary MDL files here</strong><p>or choose files from your device · maximum 40 MiB per file</p></div><label class="button secondary" for="files">Choose files <span>↗</span></label><input id="files" type="file" accept=".mdl" multiple></div>
+    <div class="options"><label class="check"><input type="checkbox" id="splits"><span>Keep vertex splits</span></label><span class="hint">Optional · preserves split vertices and generated tangents</span></div>
+    <div class="actions"><div id="selection" class="selection">No files selected</div><button class="button primary" id="convert" disabled>Convert to ASCII <span>→</span></button></div>
+    <div id="status" class="status" aria-live="polite">Loading converter …</div>
+  </section>
+  <section id="results-section" class="results" hidden><div class="resultshead"><div><div class="section-label">02 / RESULTS</div><h2>Your models</h2></div><button class="textbtn" id="clear">Clear list ×</button></div><div id="results"></div></section>
+  <section class="notes"><article><div class="note-num">01</div><h3>Your files stay with you.</h3><p>Conversion takes place locally in your browser. Model data is not sent to a server.</p></article><article><div class="note-num">02</div><h3>For NWN 1 &amp; Enhanced Edition.</h3><p>Based on cleanmodels. Some body parts need skeleton data for complete conversion; this version does not load it.</p></article><article><div class="note-num">03</div><h3>Check the warnings.</h3><p>Damaged or unusual models may be incomplete. Any warnings appear with each result.</p></article></section>
+  <footer><span>NWN / MDL → ASCII</span><span>POWERED BY <a href="https://github.com/plenarius/cleanmodels" target="_blank" rel="noopener noreferrer">CLEANMODELS ↗</a></span></footer>
+</main>
+<script src="app.js" defer></script>
+</body></html>
